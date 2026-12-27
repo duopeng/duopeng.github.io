@@ -659,7 +659,15 @@ body.offcanvas {
 
 #software .colorlib-heading {
   letter-spacing: 3px;
-  margin-bottom: 9px;
+  margin-bottom: 3px;
+}
+
+.software-subtitle {
+  margin: 0 0 7px;
+  color: #526478;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
 }
 
 .software-list {
@@ -770,7 +778,6 @@ body.offcanvas {
   #software .colorlib-heading {
     font-size: 17px;
     letter-spacing: 2.4px;
-    margin-bottom: 6px;
     text-wrap: balance;
   }
 
