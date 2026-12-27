@@ -626,9 +626,15 @@ body {
 }
 
 .featured-publications li {
-  border-left: 3px solid #2c98f0;
-  padding-left: 1.25em;
+  position: relative;
+  padding-left: 66px;
   margin-bottom: 2.25em;
+}
+
+.publication-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 
 .featured-publications li:last-child {
@@ -652,8 +658,36 @@ body {
   font-size: 0.94em;
 }
 
-.publication-details strong {
-  color: #16628f;
+.publication-grassp .publication-details strong {
+  color: #0b716f;
+}
+
+.publication-rnaquarium .publication-details strong {
+  color: #714ca4;
+}
+
+@media (max-width: 935px) {
+  .featured-publications li {
+    padding-left: 0;
+  }
+
+  .publication-icon {
+    position: static;
+    float: left;
+    width: 39px;
+    height: 39px;
+    margin: 1px 13px 0 0;
+  }
+
+  .featured-publications .publication-title {
+    display: flow-root;
+    font-size: 17px;
+    text-wrap: pretty;
+  }
+
+  .featured-publications .publication-authors {
+    clear: both;
+  }
 }
 
 .featured-publications p {
