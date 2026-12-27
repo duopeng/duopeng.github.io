@@ -449,6 +449,7 @@ body.offcanvas {
 }
 
 #publications,
+#collaborations-heading,
 .publications {
   scroll-margin-top: 55px;
 }
@@ -456,6 +457,44 @@ body.offcanvas {
 .publications .colorlib-heading {
   margin-bottom: 1.25em;
   letter-spacing: 3px;
+}
+
+#collaborations summary {
+  display: flex;
+  align-items: center;
+  gap: 0.9em;
+  cursor: pointer;
+  list-style: none;
+}
+
+#collaborations summary::-webkit-details-marker {
+  display: none;
+}
+
+#collaborations summary::before {
+  content: "";
+  flex: 0 0 0.65em;
+  height: 0.65em;
+  border: solid #136ca7;
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+}
+
+#collaborations details[open] summary::before {
+  transform: rotate(45deg);
+}
+
+#collaborations summary .colorlib-heading {
+  margin-bottom: 0;
+}
+
+#collaborations summary:hover .colorlib-heading,
+#collaborations summary:focus-visible .colorlib-heading {
+  color: #136ca7;
+}
+
+#collaborations .publication-list {
+  margin-top: 1.5em;
 }
 
 .publication-key {

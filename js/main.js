@@ -145,9 +145,22 @@
 
 	var clickMenu = function() {
 
+		var collaborations = document.querySelector('#collaborations details');
+		function revealLinkedPapers() {
+			if (window.location.hash === '#collaborations') collaborations.open = true;
+		}
+		revealLinkedPapers();
+		window.addEventListener('hashchange', revealLinkedPapers);
+		collaborations.addEventListener('toggle', function() {
+			// Opening the list shifts the scroll positions of the sections below it.
+			window.Waypoint.refreshAll();
+		});
+
 		$('#navbar a:not([class="external"])').click(function(event){
 			var section = $(this).data('nav-section'),
 				navbar = $('#navbar');
+
+			if (section === 'collaborations') collaborations.open = true;
 
 				if ( $('[data-section="' + section + '"]').length ) {
 			    	$('html, body').animate({
