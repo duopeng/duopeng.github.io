@@ -1,17 +1,18 @@
-// Publication titles link to DOIs, which also identify the works in OpenAlex.
+// A paper can appear in multiple sections. Request each DOI only once.
 (async function () {
   const prefix = 'https://doi.org/';
   const papers = new Map();
-  document.querySelectorAll('.publication-title').forEach(link => {
+  document.querySelectorAll('.publication-title, a[data-citations]').forEach(link => {
     if (link.href.startsWith(prefix)) {
-      papers.set(link.href.slice(prefix.length).toLowerCase(), link.parentElement.querySelector('.publication-meta'));
+      papers.set(link, link.href.slice(prefix.length).toLowerCase());
     }
   });
   if (!papers.size) return;
 
   const cacheKey = 'publications.openalex.v1';
   const maxAge = 24 * 60 * 60 * 1000;
-  const filter = 'doi:' + Array.from(papers.keys()).join('|');
+  const dois = new Set(papers.values());
+  const filter = 'doi:' + Array.from(dois).join('|');
 
   async function getCounts() {
     try {
@@ -26,7 +27,7 @@
     const params = new URLSearchParams({
       filter,
       select: 'id,doi,locations,cited_by_count',
-      per_page: papers.size
+      per_page: dois.size
     });
     const response = await fetch('https://api.openalex.org/works?' + params, { referrerPolicy: 'no-referrer' });
     if (!response.ok) return {};
@@ -39,7 +40,7 @@
       for (const url of urls) {
         if (!url || !url.startsWith(prefix)) continue;
         const doi = url.slice(prefix.length).toLowerCase();
-        if (papers.has(doi)) counts[doi] = { id: work.id, count: work.cited_by_count };
+        if (dois.has(doi)) counts[doi] = { id: work.id, count: work.cited_by_count };
       }
     }
     try {
@@ -51,7 +52,7 @@
   }
 
   const counts = await getCounts().catch(() => ({}));
-  for (const [doi, meta] of papers) {
+  for (const [paper, doi] of papers) {
     const citation = counts[doi];
     if (!citation || !Number.isSafeInteger(citation.count) || citation.count < 0) continue;
     if (!/^https:\/\/openalex\.org\/W\d+$/.test(citation.id)) continue;
@@ -59,8 +60,14 @@
     link.href = citation.id;
     link.target = '_blank';
     link.rel = 'noopener';
-    link.textContent = citation.count.toLocaleString('en') + (citation.count === 1 ? ' citation' : ' citations') + ' on OpenAlex';
-    meta.appendChild(link);
+    link.textContent = citation.count.toLocaleString('en') + (citation.count === 1 ? ' citation' : ' citations');
+    if (paper.hasAttribute('data-citations')) {
+      link.title = 'View citations on OpenAlex';
+      paper.after(link);
+    } else {
+      link.append(' on OpenAlex');
+      paper.parentElement.querySelector('.publication-meta').append(link);
+    }
   }
   if (window.Waypoint) window.Waypoint.refreshAll();
 })();
