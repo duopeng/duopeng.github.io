@@ -1,0 +1,66 @@
+// Publication titles link to DOIs, which also identify the works in OpenAlex.
+(async function () {
+  const prefix = 'https://doi.org/';
+  const papers = new Map();
+  document.querySelectorAll('.publication-title').forEach(link => {
+    if (link.href.startsWith(prefix)) {
+      papers.set(link.href.slice(prefix.length).toLowerCase(), link.parentElement.querySelector('.publication-meta'));
+    }
+  });
+  if (!papers.size) return;
+
+  const cacheKey = 'publications.openalex.v1';
+  const maxAge = 24 * 60 * 60 * 1000;
+  const filter = 'doi:' + Array.from(papers.keys()).join('|');
+
+  async function getCounts() {
+    try {
+      const cached = JSON.parse(localStorage.getItem(cacheKey));
+      if (cached && cached.filter === filter && Date.now() - cached.time < maxAge) {
+        return cached.counts;
+      }
+    } catch {
+      // The page also works when browser storage is disabled.
+    }
+
+    const params = new URLSearchParams({
+      filter,
+      select: 'id,doi,locations,cited_by_count',
+      per_page: papers.size
+    });
+    const response = await fetch('https://api.openalex.org/works?' + params, { referrerPolicy: 'no-referrer' });
+    if (!response.ok) return {};
+
+    const { results } = await response.json();
+    const counts = {};
+    for (const work of results) {
+      // OpenAlex may merge preprints and list the requested DOI as an alternate location.
+      const urls = [work.doi, ...(work.locations || []).map(location => location.landing_page_url)];
+      for (const url of urls) {
+        if (!url || !url.startsWith(prefix)) continue;
+        const doi = url.slice(prefix.length).toLowerCase();
+        if (papers.has(doi)) counts[doi] = { id: work.id, count: work.cited_by_count };
+      }
+    }
+    try {
+      localStorage.setItem(cacheKey, JSON.stringify({ filter, time: Date.now(), counts }));
+    } catch {
+      // Storage is optional.
+    }
+    return counts;
+  }
+
+  const counts = await getCounts().catch(() => ({}));
+  for (const [doi, meta] of papers) {
+    const citation = counts[doi];
+    if (!citation || !Number.isSafeInteger(citation.count) || citation.count < 0) continue;
+    if (!/^https:\/\/openalex\.org\/W\d+$/.test(citation.id)) continue;
+    const link = document.createElement('a');
+    link.href = citation.id;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = citation.count.toLocaleString('en') + (citation.count === 1 ? ' citation' : ' citations') + ' on OpenAlex';
+    meta.appendChild(link);
+  }
+  if (window.Waypoint) window.Waypoint.refreshAll();
+})();
