@@ -222,7 +222,6 @@ figure {
 			display: block;
 			text-align: center;
 			color: $brand-black;
-			padding-right: .3em;
 		}
 	}
 	#colorlib-main-menu {
@@ -1080,11 +1079,9 @@ body {
   }
 }
 
-@media (max-width: 768px) {
-  /* Keep the intro clear of the fixed menu button. */
-  .colorlib-about {
-    padding-top: 73px;
-  }
+/* Room above the intro. On phones it also keeps the text clear of the fixed menu button. */
+.colorlib-about {
+  padding-top: 72px;
 }
 
 .heading-meta{
