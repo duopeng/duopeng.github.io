@@ -12,6 +12,9 @@
   const cacheKey = 'publications.openalex.v1';
   const maxAge = 24 * 60 * 60 * 1000;
   const dois = new Set(papers.values());
+  // Counts quoted in running text name their paper by DOI.
+  const quoted = document.querySelectorAll('[data-citation-count]');
+  quoted.forEach(quote => dois.add(quote.dataset.citationCount.toLowerCase()));
   const filter = 'doi:' + Array.from(dois).join('|');
 
   async function getCounts() {
@@ -67,6 +70,13 @@
     } else {
       link.append(' on OpenAlex');
       paper.parentElement.querySelector('.publication-meta').append(link);
+    }
+  }
+  // A quoted count keeps the number written in the page unless a fresh one arrives.
+  for (const quote of quoted) {
+    const citation = counts[quote.dataset.citationCount.toLowerCase()];
+    if (citation && Number.isSafeInteger(citation.count) && citation.count >= 0) {
+      quote.textContent = citation.count.toLocaleString('en');
     }
   }
   if (window.Waypoint) window.Waypoint.refreshAll();

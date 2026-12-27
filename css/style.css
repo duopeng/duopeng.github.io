@@ -851,6 +851,122 @@ body.offcanvas {
   }
 }
 
+/* Intro and R&D journey */
+.intro-lede {
+  margin: 0 0 1.7em;
+  color: #29394a;
+  font-size: 16.5px;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.about-desc .journey-heading {
+  margin: 0 0 1px;
+  font: 700 13px/1.5 "Quicksand", Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #647184;
+}
+
+.journey-subtitle {
+  margin: 0 0 11px;
+  color: #526478;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.journey {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.journey > li {
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  column-gap: 22px;
+  padding: 13px 0 12px;
+  border-top: 1px solid #e6ebf0;
+}
+
+.journey-year,
+.journey-label {
+  display: block;
+}
+
+.journey-year {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.5px;
+  color: #647184;
+}
+
+.journey-label {
+  font-weight: 700;
+  line-height: 1.35;
+  color: #202b36;
+}
+
+.journey p {
+  margin: 0;
+  color: #354352;
+  font-size: 15.5px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.journey-source {
+  display: block;
+  margin-top: 2px;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #63717e;
+}
+
+.journey a {
+  color: #136ca7;
+}
+
+.journey a:hover,
+.journey a:focus-visible {
+  color: #105f95;
+  text-decoration: underline !important;
+  text-underline-offset: 0.2em;
+}
+
+.journey a:focus-visible {
+  outline: 2px solid #136ca7;
+  outline-offset: 2px;
+}
+
+/* Stack each step when the column is narrow, including beside the sidebar. */
+@media (max-width: 935px) {
+  .journey > li {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 3px;
+  }
+
+  .journey-year,
+  .journey-label {
+    display: inline;
+  }
+
+  .journey-year::after {
+    content: " \00b7";
+  }
+}
+
+@media (max-width: 768px) {
+  /* Keep the intro clear of the fixed menu button. */
+  .colorlib-about {
+    padding-top: 73px;
+  }
+}
+
 .heading-meta {
   margin-bottom: 15px;
   display: block;
