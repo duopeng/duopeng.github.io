@@ -730,10 +730,15 @@ body {
 .publication-authors {
   display: block;
   margin: 0.25em 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.publication-authors strong {
-  white-space: nowrap;
+@media (max-width: 480px) {
+  .publication-authors {
+    font-size: 14px;
+  }
 }
 
 .publication-meta {
