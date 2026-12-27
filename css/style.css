@@ -405,17 +405,37 @@ body.offcanvas {
 
 .colorlib-heading {
   font-size: 18px;
-  margin-bottom: 4em;
+  margin-bottom: 1.25em;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 5px;
+  letter-spacing: 3px;
   line-height: 1.8;
-  position: relative; }
+  position: relative;
+  text-wrap: balance; }
   .colorlib-heading span {
     display: block; }
   @media screen and (max-width: 768px) {
     .colorlib-heading {
-      margin-bottom: 3em; } }
+      font-size: 17px;
+      letter-spacing: 2.4px; } }
+  @media screen and (max-width: 370px) {
+    .colorlib-heading {
+      font-size: 16px;
+      letter-spacing: 1.8px; } }
+
+/* A title sits close to its own subtitle. */
+.colorlib-heading:has(+ .section-subtitle) {
+  margin-bottom: 3px;
+}
+
+.section-subtitle {
+  margin: 0 0 7px;
+  color: #526478;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
 
 #colorlib-aside #colorlib-main-menu .publication-nav {
   width: max-content;
@@ -452,11 +472,6 @@ body.offcanvas {
 #collaborations-heading,
 .publications {
   scroll-margin-top: 55px;
-}
-
-.publications .colorlib-heading {
-  margin-bottom: 1.25em;
-  letter-spacing: 3px;
 }
 
 #collaborations summary {
@@ -669,19 +684,6 @@ body.offcanvas {
   padding: 42px 0 38px;
 }
 
-#software .colorlib-heading {
-  letter-spacing: 3px;
-  margin-bottom: 3px;
-}
-
-.software-subtitle {
-  margin: 0 0 7px;
-  color: #526478;
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.5;
-}
-
 .software-list {
   list-style: none;
   margin: 0;
@@ -787,12 +789,6 @@ body.offcanvas {
     padding: 73px 0 20px;
   }
 
-  #software .colorlib-heading {
-    font-size: 17px;
-    letter-spacing: 2.4px;
-    text-wrap: balance;
-  }
-
   .software-list > li {
     scroll-margin-top: 58px;
   }
@@ -840,11 +836,6 @@ body.offcanvas {
 }
 
 @media (max-width: 370px) {
-  #software .colorlib-heading {
-    font-size: 16px;
-    letter-spacing: 1.8px;
-  }
-
   .tool-links {
     column-gap: 10px;
     font-size: 13.5px;
@@ -860,26 +851,9 @@ body.offcanvas {
   text-wrap: pretty;
 }
 
-.about-desc .journey-heading {
-  margin: 0 0 1px;
-  font: 700 13px/1.5 "Quicksand", Arial, sans-serif;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: #647184;
-}
-
-.journey-subtitle {
-  margin: 0 0 11px;
-  color: #526478;
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.5;
-  text-wrap: pretty;
-}
-
 .journey {
   list-style: none;
-  margin: 0;
+  margin: 11px 0 0;
   padding: 0;
 }
 
