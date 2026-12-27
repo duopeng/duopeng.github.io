@@ -569,6 +569,13 @@ body.offcanvas {
   color: #202b36;
 }
 
+.publication-title::after {
+  /* Keep the link icon with the title's last word. */
+  content: "\00a0";
+  padding-right: 1em;
+  background: url("../images/external-link.svg") no-repeat right center / 0.95em 0.95em;
+}
+
 .publications a:hover,
 .publications a:focus {
   color: #136ca7;
