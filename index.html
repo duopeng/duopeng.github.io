@@ -81,8 +81,14 @@
 						<li class="active"><a href="#" data-nav-section="about">Home</a></li>
 						<li><a href="#" data-nav-section="ai">AI Philosophy</a></li>
 						<!--<li><a href="#" data-nav-section="services">Services</a></li>-->
-						<li><a href="#publications" data-nav-section="blog">Publications</a></li>
-						<li><a href="#collaborations" data-nav-section="collaborations">Collaborations</a></li>
+						<li>
+							<a href="#publications" data-nav-section="publications">Publications</a>
+							<ul class="publication-nav" aria-label="Publication categories">
+								<li><a href="#senior-author" data-nav-section="senior-author">Senior Author</a></li>
+								<li><a href="#first-author" data-nav-section="first-author">First Author</a></li>
+								<li><a href="#collaborations" data-nav-section="collaborations">Collaborations</a></li>
+							</ul>
+						</li>
 						<li><a href="#" data-nav-section="education">Education</a></li>
 						<li><a href="#" data-nav-section="experience">Experience</a></li>
 						<li><a href="#" data-nav-section="work">Software</a></li>
@@ -301,25 +307,38 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 			</section>
 -->
 
-			<section id="publications" class="colorlib-blog publications" data-section="blog" aria-labelledby="publications-heading">
+			<div id="publications" data-section="publications">
+			<section id="senior-author" class="colorlib-blog publications" data-section="senior-author" aria-labelledby="senior-author-heading">
 				<div class="colorlib-narrow-content">
-					<h2 class="colorlib-heading" id="publications-heading">First &amp; Corresponding Author Publications</h2>
-					<p class="publication-key"><span>† Corresponding author</span> <span>* Equal contribution</span></p>
-					<ol class="publication-list">
+					<h2 class="colorlib-heading" id="senior-author-heading">Senior &amp; Corresponding Author Publications</h2>
+					<ul class="publication-list featured-publications">
 						<li>
 							<a class="publication-title" href="https://doi.org/10.64898/2026.11.23.768756" target="_blank" rel="noopener">grassp: A graph-based framework unifies subcellular proteomics across assays and studies</a>
 							<span class="publication-authors">M. Frank, S. Vaid, M. Bhave, K. Awayan, M. Clark, F. McCarthy, …, J.E. Elias, M.D. Leonetti, <strong>D. Peng</strong><sup>†</sup></span>
-							<div class="publication-meta"><span><em>bioRxiv preprint</em> · <time datetime="2026-11-28">Nov 28, 2026</time></span> <a href="https://grassp.apps.biohub.org/" target="_blank" rel="noopener">Web app</a> <a href="https://github.com/czbiohub-sf/grassp" target="_blank" rel="noopener">Code</a></div>
-						</li>
-						<li>
-							<a class="publication-title" href="https://doi.org/10.1038/s41598-026-77277-z" target="_blank" rel="noopener">OocystMeter, a machine-learning algorithm to count and measure <i>Plasmodium</i> oocysts, reveals a clustering pattern in the <i>Anopheles</i> midgut</a>
-							<span class="publication-authors"><strong>D. Peng</strong><sup>†</sup>, E. Marrogi, E. Nelson, Q. Liu, T.A. Rinvee, L.E. de Vries, K. Thornburg, N. Singh, W.R. Shaw, F. Catteruccia<sup>†</sup></span>
-							<div class="publication-meta"><span><em>Scientific Reports</em> 2026</span></div>
+							<div class="publication-details"><span><em>bioRxiv preprint</em> · <time datetime="2026-11-28">Nov 28, 2026</time></span> <strong>Senior corresponding author</strong></div>
+							<p>We analyzed 103 datasets from three species and combined 51 human datasets to map where 9,530 proteins reside inside human cells.</p>
+							<div class="publication-meta"><a href="https://doi.org/10.64898/2026.11.23.768756" target="_blank" rel="noopener">Paper</a> <a href="https://grassp.apps.biohub.org/" target="_blank" rel="noopener">Interactive portal</a> <a href="https://github.com/czbiohub-sf/grassp" target="_blank" rel="noopener">GitHub</a></div>
 						</li>
 						<li>
 							<a class="publication-title" href="https://doi.org/10.64898/2026.06.17.732950" target="_blank" rel="noopener">RNAquarium: an archive-scale atlas of zebrafish gene expression coupled with pan-taxonomic profiling reveals diverse viral drivers of transcriptomic states</a>
 							<span class="publication-authors">Y. Aniseia<sup>*</sup>, E. Waltari<sup>*</sup>, H. Huang, L. Lima, G. Rahman, M. Frank, A. Zhou, Y.-J. Kim, J. Paras, S. Baker, Y. Şenbabaoğlu, <strong>D. Peng</strong><sup>†</sup>, K. Balla<sup>†</sup></span>
-							<div class="publication-meta"><span><em>bioRxiv preprint</em> · <time datetime="2026-11-11">Revised Nov 11, 2026</time></span> <a href="https://portal.rnaquarium.org/" target="_blank" rel="noopener">Web app</a></div>
+							<div class="publication-details"><span><em>bioRxiv preprint</em> · <time datetime="2026-11-11">Revised Nov 11, 2026</time></span> <strong>Co-corresponding author</strong></div>
+							<p>We identified previously unknown viruses in public zebrafish RNA sequencing data and linked a relative of influenza B virus to distinct patterns of gene expression.</p>
+							<div class="publication-meta"><a href="https://doi.org/10.64898/2026.06.17.732950" target="_blank" rel="noopener">Paper</a> <a href="https://portal.rnaquarium.org/" target="_blank" rel="noopener">Interactive portal</a> <a href="https://github.com/czbiohub-sf/RNAquarium" target="_blank" rel="noopener">GitHub</a></div>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<section id="first-author" class="colorlib-blog publications" data-section="first-author" aria-labelledby="first-author-heading">
+				<div class="colorlib-narrow-content">
+					<h2 class="colorlib-heading" id="first-author-heading">First &amp; Co-First Author Publications</h2>
+					<p class="publication-key"><span>† Corresponding author</span> <span>* Equal contribution</span></p>
+					<ol class="publication-list">
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1038/s41598-026-77277-z" target="_blank" rel="noopener">OocystMeter, a machine-learning algorithm to count and measure <i>Plasmodium</i> oocysts, reveals a clustering pattern in the <i>Anopheles</i> midgut</a>
+							<span class="publication-authors"><strong>D. Peng</strong><sup>†</sup>, E. Marrogi, E. Nelson, Q. Liu, T.A. Rinvee, L.E. de Vries, K. Thornburg, N. Singh, W.R. Shaw, F. Catteruccia<sup>†</sup></span>
+							<div class="publication-meta"><span><em>Scientific Reports</em> 2026</span></div>
 						</li>
 						<li>
 							<a class="publication-title" href="https://doi.org/10.1016/j.cell.2024.11.028" target="_blank" rel="noopener">Global organelle profiling reveals subcellular localization and remodeling at proteome scale</a>
@@ -403,6 +422,8 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					<p><a href="https://scholar.google.com/citations?user=ak9VmogAAAAJ&amp;hl=en" target="_blank" rel="noopener">See all publications on Google Scholar</a></p>
 				</div>
 			</section>
+
+			</div>
 
 			<section class="colorlib-education" data-section="education">
 				<div class="colorlib-narrow-content">
