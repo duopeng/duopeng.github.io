@@ -935,11 +935,9 @@ body.offcanvas {
   }
 }
 
-@media (max-width: 768px) {
-  /* Keep the intro clear of the fixed menu button. */
-  .colorlib-about {
-    padding-top: 73px;
-  }
+/* Room above the intro. On phones it also keeps the text clear of the fixed menu button. */
+.colorlib-about {
+  padding-top: 72px;
 }
 
 .heading-meta {
