@@ -300,6 +300,30 @@
 		})
 	};
 
+	// Links in the intro that point further down the page scroll there quickly instead of jumping,
+	// so the reader sees the page move.
+	var introLinks = function() {
+
+		var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+
+		$('.colorlib-about a[href^="#"]').on('click', function(event) {
+			var hash = this.hash,
+				target = hash.length > 1 && document.getElementById(hash.slice(1)),
+				byPointer = event.originalEvent && event.originalEvent.detail > 0;
+
+			// Keyboard activation and reduced-motion settings keep the browser's own jump.
+			if (!target || !byPointer || (reduceMotion && reduceMotion.matches)) return;
+
+			var top = $(target).offset().top - (parseFloat(window.getComputedStyle(target).scrollMarginTop) || 0);
+
+			event.preventDefault();
+			$('html, body').stop().animate({ scrollTop: top }, 700, 'easeInOutExpo').promise().done(function() {
+				if (window.history.pushState) window.history.pushState(null, '', hash);
+			});
+		});
+
+	};
+
 	// Document on load.
 	$(function(){
 		fullHeight();
@@ -309,6 +333,7 @@
 		burgerMenu();
 
 		clickMenu();
+		introLinks();
 		// navActive();
 		navigationSection();
 		// windowScroll();
