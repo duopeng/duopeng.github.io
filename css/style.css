@@ -547,18 +547,7 @@ body.offcanvas {
 }
 
 .publication-details {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25em 1.2em;
   font-size: 0.94em;
-}
-
-.publication-grassp .publication-details strong {
-  color: #0b716f;
-}
-
-.publication-rnaquarium .publication-details strong {
-  color: #714ca4;
 }
 
 @media (max-width: 935px) {
