@@ -34,8 +34,6 @@
 	<link rel="stylesheet" href="css/bootstrap.css">
 	<!-- Flexslider  -->
 	<link rel="stylesheet" href="css/flexslider.css">
-	<!-- Flaticons  -->
-	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
 	<!-- Owl Carousel -->
 	<link rel="stylesheet" href="css/owl.carousel.min.css">
 	<link rel="stylesheet" href="css/owl.theme.default.min.css">
@@ -81,10 +79,17 @@
 						<li class="active"><a href="#" data-nav-section="about">Home</a></li>
 						<li><a href="#" data-nav-section="ai">AI Philosophy</a></li>
 						<!--<li><a href="#" data-nav-section="services">Services</a></li>-->
-						<li><a href="#" data-nav-section="blog">Publications</a></li>
+						<li>
+							<a href="#publications" data-nav-section="publications">Publications</a>
+							<ul class="publication-nav" aria-label="Publication categories">
+								<li><a href="#senior-author" data-nav-section="senior-author">Senior Author</a></li>
+								<li><a href="#first-author" data-nav-section="first-author">First Author</a></li>
+								<li><a href="#collaborations" data-nav-section="collaborations">Collaborations</a></li>
+							</ul>
+						</li>
+						<li><a href="#software" data-nav-section="work">Software</a></li>
 						<li><a href="#" data-nav-section="education">Education</a></li>
 						<li><a href="#" data-nav-section="experience">Experience</a></li>
-						<li><a href="#" data-nav-section="work">Software</a></li>
 						<!-- <li><a href="#" data-nav-section="skills">Things I do</a></li> -->
 						<!--
 						<li><a href="#" data-nav-section="contact">Contact</a></li> -->
@@ -300,100 +305,213 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 			</section>
 -->
 
-			<section class="colorlib-blog" data-section="blog">
+			<div id="publications" data-section="publications">
+			<section id="senior-author" class="colorlib-blog publications" data-section="senior-author" aria-labelledby="senior-author-heading">
 				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<!-- <span class="heading-meta">About Us</span> -->
-										<h2 class="colorlib-heading">First & Corresponding Publications</h2>
-										
-										<p><sup><span style="font-size:150%;">&dagger;</span></sup> corresponding author<br><span style="font-size:125%;">*</span> equal contribution</p>
-										<p><a href="https://www.biorxiv.org/content/10.64898/2026.06.17.732950v1", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>1.</strong>&nbsp   Y. Aniseia<span style="font-size:125%;">*</span>, E. Waltari<span style="font-size:125%;">*</span>, H. Huang, L. Lima, G. Rahman, M. Frank, A. Zhou, Y.J. Kim, J. Paras, S. Baker, Y. &#350;enbabao&#287;lu, <strong>D. Peng</strong><sup><span style="font-size:150%;">&dagger;</span></sup>, K. Balla<sup><span style="font-size:150%;">&dagger;</span></sup> (2026) RNAquarium: an archive-scale atlas of zebrafish gene expression coupled with pan-taxonomic profiling reveals diverse viral drivers of transcriptomic states. <i><u>bioRxiv</u></i></a>
-											<a href="https://www.biorxiv.org/content/10.64898/2026.06.17.732950v1", target="_blank", style="text-decoration: none;"> [link]</a><a href="https://portal.rnaquarium.org/", target="_blank", style="text-decoration: none;"> [webapp]</a>
-										</p>
-										<p><a href="https://www.cell.com/cell/fulltext/S0092-8674(24)01344-8", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>2.</strong>&nbsp   M.Y. Hein<span style="font-size:125%;">*</span><sup><span style="font-size:150%;">&dagger;</span></sup>, <strong>D. Peng<span style="font-size:125%;">*</span></strong><sup><span style="font-size:150%;">&dagger;</span></sup>, V. Todorova*, F. McCarthy*, K. Kim*, C. Liu*, ..., J.E. Elias<sup><span style="font-size:150%;">&dagger;</span></sup>, M.D. Leonetti<sup><span style="font-size:150%;">&dagger;</span></sup> (2025) Global organelle profiling reveals subcellular localization and remodeling at proteome scale. <i><u>Cell</u></i></a>
-											<a href="https://www.cell.com/cell/fulltext/S0092-8674(24)01344-8", target="_blank", style="text-decoration: none;"> [link]</a><a href="https://organelles.sf.czbiohub.org/", target="_blank", style="text-decoration: none;"> [webapp]</a> 
-										</p>
-										<p><a href="https://www.biorxiv.org/content/10.1101/2025.06.28.662088v1", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>3.</strong>&nbsp   <strong>D. Peng</strong><sup><span style="font-size:150%;">&dagger;</span></sup>, E. Marrogi, E. Nelson, Q. Liu, T.A. Rinvee, L.E. de Vries, K. Thornburg, N. Singh, W.R. Shaw, F. Catteruccia<sup><span style="font-size:150%;">&dagger;</span></sup> (2025) OocystMeter, a machine-learning algorithm to count and measure Plasmodium oocysts, reveals clustering patterns in the Anopheles midgut <i><u>bioRxiv</u></i></a>
-											<a href="https://www.biorxiv.org/content/10.1101/2025.06.28.662088v1", target="_blank", style="text-decoration: none;"> [link]</a>  
-										</p>
-										<p><a href="https://doi.org/10.1093/nar/gkae553", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>4.</strong>&nbsp   <strong>D. Peng</strong><sup><span style="font-size:150%;">&dagger;</span></sup>, M. Vangipuram, J. Wong, M.D. Leonetti<sup><span style="font-size:150%;">&dagger;</span></sup> (2024) protoSpaceJAM: an open-source, customizable and web-accessible design platform for CRISPR/Cas insertional knock-in. <i><u>Nucleic Acids Research</u></i></a>
-											<a href="https://doi.org/10.1093/nar/gkae553", target="_blank", style="text-decoration: none;"> [link]</a><a href="https://protospacejam.czbiohub.org/", target="_blank", style="text-decoration: none;"> [webapp]</a> 
-										</p>
-										<p><a href="https://www.nature.com/articles/s41586-022-04908-6", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>5.</strong>&nbsp   <strong>D. Peng</strong>, E.G. Kakani, E.Mameli, C. Vidoudez, S.N. Mitchell, G.E. Merrihew, M.J. MacCoss, K. Adams, T.A. Rinvee, W.R Shaw, F. Catteruccia. (2022) A male steroid controls female sexual behaviour in the malaria mosquito. <i><u>Nature</u></i></a>
-											<a href="https://www.nature.com/articles/s41586-022-04908-6", target="_blank", style="text-decoration: none;"> [link]</a>
-										</p>
-										<p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5320623/", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>6.</strong>&nbsp   <strong>D. Peng</strong>, R. Tarleton. (2015) EuPaGDT: A Web Tool Tailored to Design CRISPR Guide RNAs for Eukaryotic Pathogens. <i><u>Microbial Genomics</u></i> </a>
-											<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5320623/", target="_blank", style="text-decoration: none;"> [link]</a><a href="http://grna.ctegd.uga.edu/", target="_blank", style="text-decoration: none;"> [webapp]</a>
-											<span class="cite-badge" role="img" aria-label="Highly cited: 384 citations" title="384 citations">
-												<span aria-hidden="true">🔥</span>
-											</span> cited 384 times
-										</p>
-										<p><a href="https://mbio.asm.org/content/6/1/e02097-14.long", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>7.</strong>&nbsp   <strong>D. Peng</strong>, S.P. Kurup, P.Y. Yao, T.A. Minning, R.L. Tarleton. (2014) CRISPR-Cas9-mediated Single-gene and Gene Family Disruption in Trypanosoma cruzi. <i><u>mBio</u></i></a>
-											<a href="https://mbio.asm.org/content/6/1/e02097-14.long", target="_blank", style="text-decoration: none;"> [link]</a>
-											<span class="cite-badge" role="img" aria-label="Highly cited: 252 citations" title="252 citations">
-												<span aria-hidden="true">🔥</span>
-											</span> cited 252 times
-										</p>
-										<p><a href="https://www.frontiersin.org/articles/10.3389/fpls.2014.00615/full", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>8.</strong>&nbsp   <strong>D. Peng</strong>, X. Gu, L.J. Xue, J.H. Leebens-Mack, C.J. Tsai. (2014) Bayesian phylogeny of sucrose transporters: Ancient Origins, Differential Expansion and Convergent Evolution in Monocots and Dicots. <i><u>Frontiers in Plant Science</u></i></a>
-											<a href="https://www.frontiersin.org/articles/10.3389/fpls.2014.00615/full", target="_blank", style="text-decoration: none;"> [link]</a>
-										</p>
-										<p><a href="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-016-3037-z", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>9.</strong>&nbsp   D.B. Weatherly<span style="font-size:125%;">*</span>, <strong>D. Peng<span style="font-size:125%;">*</span></strong>, RL Tarleton. (2016)  Recombination-driven Generation of the Largest Pathogen Repository of Antigen Variants in the Protozoan Trypanosoma cruzi. <i><u>BMC Genomics</u></i></a>
-											<a href="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-016-3037-z", target="_blank", style="text-decoration: none;"> [link]</a>
-										</p>
-										<p><a href="https://academic.oup.com/mbe/article/30/9/2087/998266", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>10.</strong>&nbsp   Z. Zuo<span style="font-size:125%;">*</span>, <strong>D. Peng<span style="font-size:125%;">*</span></strong>, X. Yin, X. Zhou, H. Cheng, R. Zhou. (2013) Genome-wide Analysis Reveals Origin of Transfer RNA Genes From tRNA Halves. <i><u>Molecular Biology and Evolution</u></i></a>
-											<a href="https://academic.oup.com/mbe/article/30/9/2087/998266", target="_blank", style="text-decoration: none;"> [link]</a>
-										</p>
-
-										<p><a href="https://scholar.google.com/citations?user=ak9VmogAAAAJ&hl=en", target="_blank">See Google Scholar for a complete list</a></p>
-										<!-- <p><a href="https://mbio.asm.org/content/8/6/e01788-17.short", target="_blank", style="text-decoration: none; color: #333333;"><strong>7.</strong>&nbsp   L.C.S. Medeiros, L. South, <strong>D. Peng</strong>, J.M. Bustamante, W. Wang, M. Bunkofske, N. Perumal, F. Sanchez-Valdez, R.L. Tarleton. (2017) Rapid, Selection-Free, High-Efficiency Genome Editing in Protozoan Parasites Using CRISPR-Cas9 Ribonucleoproteins. <u>mBio</u> (Cited by 47)</a></p>-->
-										<!-- <p><a href="https://www.cell.com/cell/fulltext/S0092-8674(19)30219-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867419302193%3Fshowall%3Dtrue", style="text-decoration: none; color: #333333;">
-											<strong>9.</strong>&nbsp   K. Werling, R. Shaw, M. Itoe, K. Westervelt, P. Marcenac, D. Paton, <strong>D. Peng</strong>, N. Singh, A. Smidler, A. South, A. Deik, L. Mancio-Silva, A. Demas, E. Calvo, S. Bhatia, C. Clish, F. Catteruccia (2018) Steroid Hormone Function Controls Non-competitive Plasmodium Development in Anopheles. <u>Cell</u> </a>
-											<a href="https://www.cell.com/cell/fulltext/S0092-8674(19)30219-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867419302193%3Fshowall%3Dtrue", style="text-decoration: none;"> [link]</a>
-										</p>
-										<p><a href="https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1009254", style="text-decoration: none; color: #333333;">
-											<strong>10.</strong>&nbsp   W. Wang, <strong>D. Peng</strong>, RP Baptista, Y Li, JC Kissinger, RL Tarleton. (2021) Strain-specific genome evolution in Trypanosoma cruzi, the agent of Chagas disease. <u>PLOS Pathogens</u></a>
-											<a href="https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1009254", style="text-decoration: none;"> [link]</a>
-										</p> -->
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
+					<h2 class="colorlib-heading" id="senior-author-heading">Senior Corresponding Author Publications</h2>
+					<ul class="publication-list featured-publications">
+						<li class="publication-grassp">
+							<img class="publication-icon" src="images/grassp.svg" width="50" height="50" alt="">
+							<a class="publication-title" href="https://doi.org/10.64898/2026.11.23.768756" target="_blank" rel="noopener">grassp: A graph-based framework unifies subcellular proteomics across assays and studies</a>
+							<span class="publication-authors">M. Frank, S. Vaid, M. Bhave, K. Awayan, M. Clark, F. McCarthy, …, J.E. Elias, M.D. Leonetti, <strong>D. Peng</strong><sup>†</sup></span>
+							<div class="publication-details"><em>bioRxiv preprint</em> · <time datetime="2026-11-28">Nov 28, 2026</time></div>
+							<p>We developed a graph-based framework that harmonizes subcellular proteomics data across experimental methods and studies, enabling us to integrate 51 datasets into a map of 9,530 human proteins with finer subcellular resolution than any individual map.</p>
+							<div class="publication-meta"><a href="https://doi.org/10.64898/2026.11.23.768756" target="_blank" rel="noopener">Paper</a> <a href="https://grassp.apps.biohub.org/" target="_blank" rel="noopener">Interactive portal</a> <a href="https://github.com/czbiohub-sf/grassp" target="_blank" rel="noopener">GitHub</a></div>
+						</li>
+						<li class="publication-rnaquarium">
+							<img class="publication-icon" src="images/rnaquarium.svg" width="50" height="50" alt="">
+							<a class="publication-title" href="https://doi.org/10.64898/2026.06.17.732950" target="_blank" rel="noopener">RNAquarium: an archive-scale atlas of zebrafish gene expression coupled with pan-taxonomic profiling reveals diverse viral drivers of transcriptomic states</a>
+							<span class="publication-authors">Y. Aniseia<sup>*</sup>, E. Waltari<sup>*</sup>, H. Huang, L. Lima, G. Rahman, M. Frank, A. Zhou, Y.-J. Kim, J. Paras, S. Baker, Y. Şenbabaoğlu, <strong>D. Peng</strong><sup>†</sup>, K. Balla<sup>†</sup></span>
+							<div class="publication-details"><em>bioRxiv preprint</em> v2 · <time datetime="2026-11-11">Nov 11, 2026</time></div>
+							<p>We developed a scalable computational analysis framework that simultaneously reveals host biology and hidden microbial diversity in public RNA sequencing archives.</p>
+							<div class="publication-meta"><a href="https://doi.org/10.64898/2026.06.17.732950" target="_blank" rel="noopener">Paper</a> <a href="https://portal.rnaquarium.org/" target="_blank" rel="noopener">Interactive portal</a> <a href="https://github.com/czbiohub-sf/RNAquarium" target="_blank" rel="noopener">GitHub</a></div>
+						</li>
+					</ul>
 				</div>
 			</section>
 
-			<section class="colorlib-blog" data-section="nlp">
+			<section id="first-author" class="colorlib-blog publications" data-section="first-author" aria-labelledby="first-author-heading">
 				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<h2 class="colorlib-heading">AI agents publications</h2>
-										<p><a href="https://arxiv.org/abs/2601.18207", target="_blank", style="text-decoration: none; color: #333333;">
-											<strong>1.</strong>&nbsp   J. Burgess, J.N. Hansen, <strong>D. Peng</strong>, Y. Zhang, A. Lozano, M.W. Sun, E. Lundberg, S. Yeung-Levy. (2026) PaperSearchQA: Learning to Search and Reason over Scientific Papers with RLVR. <i><u>EACL 2026</u></i></a>
-											<a href="https://arxiv.org/abs/2601.18207", target="_blank", style="text-decoration: none;"> [link]</a>
-										</p>
-										<p><a href="https://scholar.google.com/citations?user=ak9VmogAAAAJ&hl=en", target="_blank">See Google Scholar for a complete list</a></p>
-									</div>
-								</div>
+					<h2 class="colorlib-heading" id="first-author-heading">First &amp; Co-First Author Publications</h2>
+					<p class="publication-key"><span>† Corresponding author</span> <span>* Equal contribution</span></p>
+					<ol class="publication-list">
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1038/s41598-026-77277-z" target="_blank" rel="noopener">OocystMeter, a machine-learning algorithm to count and measure <i>Plasmodium</i> oocysts, reveals a clustering pattern in the <i>Anopheles</i> midgut</a>
+							<span class="publication-authors"><strong>D. Peng</strong><sup>†</sup>, E. Marrogi, E. Nelson, Q. Liu, T.A. Rinvee, L.E. de Vries, K. Thornburg, N. Singh, W.R. Shaw, F. Catteruccia<sup>†</sup></span>
+							<div class="publication-meta"><span><em>Scientific Reports</em> 2026</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1016/j.cell.2024.11.028" target="_blank" rel="noopener">Global organelle profiling reveals subcellular localization and remodeling at proteome scale</a>
+							<span class="publication-authors">M.Y. Hein<sup>*†</sup>, <strong>D. Peng</strong><sup>*†</sup>, V. Todorova<sup>*</sup>, F. McCarthy<sup>*</sup>, K. Kim<sup>*</sup>, C. Liu<sup>*</sup>, …, J.E. Elias<sup>†</sup>, M.D. Leonetti<sup>†</sup></span>
+							<div class="publication-meta"><span><em>Cell</em> 2025</span> <a href="https://organelles.sf.czbiohub.org/" target="_blank" rel="noopener">Web app</a></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1093/nar/gkae553" target="_blank" rel="noopener">protoSpaceJAM: an open-source, customizable and web-accessible design platform for CRISPR/Cas insertional knock-in</a>
+							<span class="publication-authors"><strong>D. Peng</strong><sup>†</sup>, M. Vangipuram, J. Wong, M.D. Leonetti<sup>†</sup></span>
+							<div class="publication-meta"><span><em>Nucleic Acids Research</em> 2024</span> <a href="https://protospacejam.czbiohub.org/" target="_blank" rel="noopener">Web app</a></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1038/s41586-022-04908-6" target="_blank" rel="noopener">A male steroid controls female sexual behaviour in the malaria mosquito</a>
+							<span class="publication-authors"><strong>D. Peng</strong>, E.G. Kakani, E. Mameli, C. Vidoudez, S.N. Mitchell, G.E. Merrihew, M.J. MacCoss, K. Adams, T.A. Rinvee, W.R. Shaw, F. Catteruccia</span>
+							<div class="publication-meta"><span><em>Nature</em> 2022</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1099/mgen.0.000033" target="_blank" rel="noopener">EuPaGDT: A Web Tool Tailored to Design CRISPR Guide RNAs for Eukaryotic Pathogens</a>
+							<span class="publication-authors"><strong>D. Peng</strong>, R. Tarleton</span>
+							<div class="publication-meta"><span><em>Microbial Genomics</em> 2015</span> <a href="http://grna.ctegd.uga.edu/" target="_blank" rel="noopener">Web app</a></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1128/mBio.02097-14" target="_blank" rel="noopener">CRISPR-Cas9-mediated Single-gene and Gene Family Disruption in <i>Trypanosoma cruzi</i></a>
+							<span class="publication-authors"><strong>D. Peng</strong>, S.P. Kurup, P.Y. Yao, T.A. Minning, R.L. Tarleton</span>
+							<div class="publication-meta"><span><em>mBio</em> 2014</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.3389/fpls.2014.00615" target="_blank" rel="noopener">Bayesian phylogeny of sucrose transporters: Ancient Origins, Differential Expansion and Convergent Evolution in Monocots and Dicots</a>
+							<span class="publication-authors"><strong>D. Peng</strong>, X. Gu, L.J. Xue, J.H. Leebens-Mack, C.J. Tsai</span>
+							<div class="publication-meta"><span><em>Frontiers in Plant Science</em> 2014</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1186/s12864-016-3037-z" target="_blank" rel="noopener">Recombination-driven Generation of the Largest Pathogen Repository of Antigen Variants in the Protozoan <i>Trypanosoma cruzi</i></a>
+							<span class="publication-authors">D.B. Weatherly<sup>*</sup>, <strong>D. Peng</strong><sup>*</sup>, R.L. Tarleton</span>
+							<div class="publication-meta"><span><em>BMC Genomics</em> 2016</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1093/molbev/mst107" target="_blank" rel="noopener">Genome-wide Analysis Reveals Origin of Transfer RNA Genes From tRNA Halves</a>
+							<span class="publication-authors">Z. Zuo<sup>*</sup>, <strong>D. Peng</strong><sup>*</sup>, X. Yin, X. Zhou, H. Cheng, R. Zhou</span>
+							<div class="publication-meta"><span><em>Molecular Biology and Evolution</em> 2013</span></div>
+						</li>
+					</ol>
+				</div>
+			</section>
+
+			<section id="collaborations" class="colorlib-blog publications" data-section="collaborations" aria-labelledby="collaborations-heading">
+				<details class="colorlib-narrow-content">
+					<summary>
+						<h2 class="colorlib-heading" id="collaborations-heading">Selected Collaborative Publications</h2>
+						<span class="collaborations-hint" aria-hidden="true">Click to expand</span>
+					</summary>
+					<ol class="publication-list">
+						<li>
+							<a class="publication-title" href="https://doi.org/10.64898/2026.06.01.728087" target="_blank" rel="noopener">A multimodal perturbation atlas defines the phenotypic resolution of cellular morphology</a>
+							<span class="publication-authors">C. Liu, A. Hillsley, M. Sekhar, …, A. Lin, <strong>D. Peng</strong>, M. Frank, …, R. Gómez-Sjöberg, M.D. Leonetti</span>
+							<div class="publication-meta"><span><em>bioRxiv preprint</em> v2 · <time datetime="2026-08-25">Aug 25, 2026</time></span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.18653/v1/2026.eacl-long.88" target="_blank" rel="noopener">PaperSearchQA: Learning to Search and Reason over Scientific Papers with RLVR</a>
+							<span class="publication-authors">J. Burgess, J.N. Hansen, <strong>D. Peng</strong>, Y. Zhang, A. Lozano, M.W. Sun, E. Lundberg, S. Yeung-Levy</span>
+							<div class="publication-meta"><span><em>EACL</em> 2026</span> <a href="https://aclanthology.org/2026.eacl-long.88/" target="_blank" rel="noopener">Proceedings</a></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1038/s41467-025-65979-3" target="_blank" rel="noopener">Replicon-based genome-wide CRISPR knockout screening for the identification of host factors involved in viral replication</a>
+							<span class="publication-authors">K.W. Cheng, M. Bhave, A.L. Markhard, <strong>D. Peng</strong>, …, A.S. Puschnik, A.L. Kistler</span>
+							<div class="publication-meta"><span><em>Nature Communications</em> 2025</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1038/s41586-025-09653-0" target="_blank" rel="noopener">Mapping <i>Plasmodium</i> transitions and interactions in the <i>Anopheles</i> female</a>
+							<span class="publication-authors">Y. Yan, L.H. Verzier, E. Cheung, …, <strong>D. Peng</strong>, W.R. Shaw, F. Catteruccia</span>
+							<div class="publication-meta"><span><em>Nature</em> 2025</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1038/s41467-025-63012-1" target="_blank" rel="noopener">Targeted CRISPR screens reveal genes essential for <i>Cryptosporidium</i> survival in the host intestine</a>
+							<span class="publication-authors">L.C. Watson, K.A. Sala, N. Bernitz, …, <strong>D. Peng</strong>, L. Collinson, A. Sateriale</span>
+							<div class="publication-meta"><span><em>Nature Communications</em> 2025</span></div>
+						</li>
+						<li>
+							<a class="publication-title" href="https://doi.org/10.1128/mbio.01010-25" target="_blank" rel="noopener">Defining the host dependencies and the transcriptional landscape of RSV infection</a>
+							<span class="publication-authors">S. Sunshine, A. Puschnik, H. Retallack, M.T. Laurie, J. Liu, <strong>D. Peng</strong>, …, C.J. Ye, J.L. DeRisi</span>
+							<div class="publication-meta"><span><em>mBio</em> 2025</span></div>
+						</li>
+					</ol>
+					<p><a href="https://scholar.google.com/citations?user=ak9VmogAAAAJ&amp;hl=en" target="_blank" rel="noopener">See all publications on Google Scholar</a></p>
+				</details>
+			</section>
+
+			</div>
+
+			<section class="colorlib-blog" id="software" data-section="work" aria-labelledby="software-heading">
+				<div class="colorlib-narrow-content">
+					<h2 class="colorlib-heading" id="software-heading">Software &amp; Data Portals</h2>
+					<p class="software-subtitle">Projects I led or supervised</p>
+					<ul class="software-list" data-stars-as-of="2026-12-26">
+						<li id="software-grassp">
+							<svg class="tool-icon" width="52" height="52" viewBox="0 0 56 56" stroke-width="1.9" aria-hidden="true">
+								<rect x="4.5" y="4.5" width="36" height="36" rx="5" fill="#eee8fb" stroke="#7b61ac"/>
+								<rect x="10" y="10" width="36" height="36" rx="5" fill="#ffead8" stroke="#de834c"/>
+								<rect x="15.5" y="15.5" width="36" height="36" rx="5" fill="#f6fcfa" stroke="#0a706f"/>
+								<image href="images/grassp.svg" x="17.5" y="17.5" width="32" height="32"/>
+							</svg>
+							<h3><a href="https://grassp.apps.biohub.org/" target="_blank" rel="noopener">grassp</a></h3>
+							<p>Use a graph-based framework to integrate subcellular proteomics data across assays and studies.</p>
+							<div class="tool-links">
+								<a href="https://grassp.apps.biohub.org/" target="_blank" rel="noopener"><span class="tool-label"><span>Explore </span>portal</span><img src="images/external-link.svg" width="14" height="14" alt=""></a>
+								<a href="https://github.com/czbiohub-sf/grassp" target="_blank" rel="noopener" class="tool-repo" data-stars="16"><i class="icon-github" aria-hidden="true"></i>GitHub</a>
+								<a href="https://doi.org/10.64898/2026.11.23.768756" target="_blank" rel="noopener">Paper</a>
 							</div>
-						</div>
-					</div>
+						</li>
+						<li id="software-rnaquarium">
+							<img class="tool-icon" src="images/rnaquarium.svg" width="52" height="52" alt="">
+							<h3><a href="https://portal.rnaquarium.org/" target="_blank" rel="noopener">RNAquarium</a></h3>
+							<p>Browse zebrafish gene expression and linked microbial profiles, or run the pipeline on other species.</p>
+							<div class="tool-links">
+								<a href="https://portal.rnaquarium.org/" target="_blank" rel="noopener"><span class="tool-label"><span>Explore </span>portal</span><img src="images/external-link.svg" width="14" height="14" alt=""></a>
+								<a href="https://github.com/czbiohub-sf/RNAquarium" target="_blank" rel="noopener" class="tool-repo" data-stars="3"><i class="icon-github" aria-hidden="true"></i>GitHub</a>
+								<a href="https://doi.org/10.64898/2026.06.17.732950" target="_blank" rel="noopener">Paper</a>
+							</div>
+						</li>
+						<li id="software-organelles">
+							<svg class="tool-icon" width="52" height="52" viewBox="0 0 56 56" stroke-linecap="round" aria-hidden="true">
+								<rect x="7.5" y="7.5" width="41" height="41" rx="5" fill="#f2fbfb" stroke="#087b82" stroke-width="1.9"/>
+								<image href="images/grassp.svg" x="12" y="7.5" width="32" height="32"/>
+								<path d="M14 43H42" stroke="#087b82" stroke-width="1.45"/>
+								<path d="M17 43V40M22.5 43V37M28 43V39M33.5 43V36M39 43V38" stroke="#de834c" stroke-width="2.25"/>
+							</svg>
+							<h3><a href="https://organelles.sf.czbiohub.org/" target="_blank" rel="noopener">Global Organelle Profiling</a></h3>
+							<p>Explore the human protein localization map generated from multi-organelle immunocapture coupled to mass spectrometry.</p>
+							<div class="tool-links">
+								<a href="https://organelles.sf.czbiohub.org/" target="_blank" rel="noopener"><span class="tool-label"><span>Explore </span>portal</span><img src="images/external-link.svg" width="14" height="14" alt=""></a>
+								<a href="https://github.com/czbiohub-sf/Organelle_IP_analyses_and_figures" target="_blank" rel="noopener" class="tool-repo" data-stars="14"><i class="icon-github" aria-hidden="true"></i><span class="tool-label"><span>Analysis </span>notebooks</span></a>
+								<a href="https://doi.org/10.1016/j.cell.2024.11.028" target="_blank" rel="noopener">Paper</a>
+							</div>
+						</li>
+						<li id="software-protospacejam">
+							<img class="tool-icon" src="images/protospacejam.svg" width="52" height="52" alt="">
+							<h3><a href="https://protospacejam.sf.czbiohub.org/" target="_blank" rel="noopener">protoSpaceJAM</a></h3>
+							<p>Design CRISPR knock-ins on a genome-wide scale.</p>
+							<div class="tool-links">
+								<a href="https://protospacejam.sf.czbiohub.org/" target="_blank" rel="noopener">Launch app<img src="images/external-link.svg" width="14" height="14" alt=""></a>
+								<a href="https://github.com/czbiohub-sf/protoSpaceJAM" target="_blank" rel="noopener" class="tool-repo" data-stars="13"><i class="icon-github" aria-hidden="true"></i>GitHub</a>
+								<a href="https://doi.org/10.1093/nar/gkae553" target="_blank" rel="noopener">Paper</a>
+							</div>
+						</li>
+						<li id="software-deepgenotype">
+							<img class="tool-icon" src="images/deepgenotype.svg" width="52" height="52" alt="">
+							<h3><a href="https://github.com/czbiohub-sf/DeepGenotype" target="_blank" rel="noopener">DeepGenotype</a></h3>
+							<p>Quantify protein-level editing outcomes from deep sequencing data.</p>
+							<div class="tool-links">
+								<a href="https://github.com/czbiohub-sf/DeepGenotype" target="_blank" rel="noopener" class="tool-repo" data-stars="1"><i class="icon-github" aria-hidden="true"></i>GitHub</a>
+							</div>
+						</li>
+						<li id="software-oocystmeter">
+							<img class="tool-icon" src="images/oocystmeter.svg" width="52" height="52" alt="">
+							<h3><a href="https://github.com/duopeng/oocystMeter" target="_blank" rel="noopener">OocystMeter</a></h3>
+							<p>Count and measure malaria oocysts in microscopy images of mosquito midguts with automated image preprocessing.</p>
+							<div class="tool-links">
+								<a href="https://github.com/duopeng/oocystMeter" target="_blank" rel="noopener" class="tool-repo" data-stars="5"><i class="icon-github" aria-hidden="true"></i>GitHub</a>
+								<a href="https://github.com/duopeng/image_merge-z-stack_and_stitch" target="_blank" rel="noopener"><span class="tool-label"><span>Image </span>preprocessing</span></a>
+								<a href="https://doi.org/10.1038/s41598-026-77277-z" target="_blank" rel="noopener">Paper</a>
+							</div>
+						</li>
+						<li id="software-eupagdt">
+							<img class="tool-icon" src="images/eupagdt.svg" width="52" height="52" alt="">
+							<h3><a href="http://grna.ctegd.uga.edu/" target="_blank" rel="noopener">EuPaGDT</a></h3>
+							<p>Design CRISPR guide RNAs for eukaryotic pathogens.</p>
+							<div class="tool-links">
+								<a href="http://grna.ctegd.uga.edu/" target="_blank" rel="noopener">Launch app<img src="images/external-link.svg" width="14" height="14" alt=""></a>
+								<a href="https://doi.org/10.1099/mgen.0.000033" target="_blank" rel="noopener" data-citations>Paper</a>
+								<span class="tool-note">24,907 users in 91 countries as of 2021</span>
+							</div>
+						</li>
+					</ul>
 				</div>
 			</section>
 
@@ -662,40 +780,6 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 				   </div>
 				</div>
 			</section>
-
-			<section class="colorlib-blog" data-section="work">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<h2 class="colorlib-heading">Software developed</h2>
-
-										<p><strong>1.</strong>&nbsp  Data portal: RNAquarium - an archive-scale atlas of zebrafish gene expression and pan-taxonomic (non-host) profiling <br>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://portal.rnaquarium.org/", target="_blank", style="text-decoration: none; color: #333333;"><u>online access (hosted by the Chan Zuckerberg Biohub San Francisco)</u></a></p>
-
-										<p><strong>2.</strong>&nbsp  Pipeline: RNAquarium - a portable Nextflow pipeline for archive-scale RNA-seq processing and non-host abundance quantification, generalizable to other species <br>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/czbiohub-sf/RNAquarium" target="_blank">code base <i class="icon-github"></i></a></p>
-
-										<p><strong>3.</strong>&nbsp  Data portal for: Global organelle profiling reveals the human proteome’s subcellular landscape and its dynamic remodeling <br>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://organelles.czbiohub.org/", target="_blank", style="text-decoration: none; color: #333333;"><u>online access (hosted by the Chan Zuckerberg Biohub San Francisco)</u></a></p>
-										
-										<p><strong>4.</strong>&nbsp  Web-based App: ProtoSpaceJAM - CRISPR knock-in design at scale <br>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://protospacejam.czbiohub.org/", target="_blank", style="text-decoration: none; color: #333333;"><u>online access (hosted by the Chan Zuckerberg Biohub San Francisco)</u></a><br>
-										&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/czbiohub-sf/protoSpaceJAM" target="_blank">code base <i class="icon-github"></i></a></p>
-										
-										<p><strong>5.</strong>&nbsp  Web-based App: Eukaryotic Pathogen gRNA design tool (This webserver had 24,907 users, 49,267 visits, 17,972 job requests from 91 countries [Google Analytics, 2021])<br>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://gRNA.ctegd.uga.edu", target="_blank", style="text-decoration: none; color: #333333;"><u>online access (hosted by the University of Georgia)</u></a></p>
-										
-										<p><strong>6.</strong>&nbsp  Automated Image Preprocessing and Malaria-oocyst Recognition Tool <br>
-											&nbsp;&nbsp;&nbsp;&nbsp;code base: &nbsp;&nbsp;
-											<a href="https://github.com/duopeng/image_merge-z-stack_and_stitch" target="_blank">Preprocessing <i class="icon-github"></i></a> &nbsp;&nbsp;
-											<a href="https://github.com/duopeng/midgut_oocyst_segmentation" target="_blank">Recognition <i class="icon-github"></i></a></p>
-									</div>
-
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
 
 			<!--
 			<div class="row">
@@ -1056,6 +1140,9 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 
 	<!-- MAIN JS -->
 	<script src="js/main.js"></script>
+	<script src="js/publication-authors.js"></script>
+	<script src="js/citations.js"></script>
+	<script src="js/software-stars.js"></script>
 
 	</body>
 </html>
