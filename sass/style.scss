@@ -212,6 +212,7 @@ figure {
 	}
 	#colorlib-logo {
 		text-align: right;
+		font-family: $font-primary;
 		font-weight: 700;
 		font-size: 22px;
 		margin-bottom: .5em;
@@ -547,7 +548,8 @@ body {
 }
 
 .colorlib-heading {
-	font-size: 18px;
+	font-family: $font-primary;
+	font-size: 20px;
 	margin-bottom: 1.25em;
 	font-weight: 700;
 	text-transform: uppercase;
@@ -559,11 +561,11 @@ body {
 		display: block;
 	}
 	@media screen and (max-width: $screen-sm ) {
-		font-size: 17px;
+		font-size: 19px;
 		letter-spacing: 2.4px;
 	}
 	@media screen and (max-width: 370px) {
-		font-size: 16px;
+		font-size: 17px;
 		letter-spacing: 1.8px;
 	}
 }

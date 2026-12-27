@@ -109,6 +109,7 @@ figure {
      }
   #colorlib-aside #colorlib-logo {
     text-align: right;
+    font-family: "Quicksand", Arial, sans-serif;
     font-weight: 700;
     font-size: 22px;
     margin-bottom: .5em;
@@ -404,7 +405,8 @@ body.offcanvas {
   position: relative; }
 
 .colorlib-heading {
-  font-size: 18px;
+  font-family: "Quicksand", Arial, sans-serif;
+  font-size: 20px;
   margin-bottom: 1.25em;
   font-weight: 700;
   text-transform: uppercase;
@@ -416,11 +418,11 @@ body.offcanvas {
     display: block; }
   @media screen and (max-width: 768px) {
     .colorlib-heading {
-      font-size: 17px;
+      font-size: 19px;
       letter-spacing: 2.4px; } }
   @media screen and (max-width: 370px) {
     .colorlib-heading {
-      font-size: 16px;
+      font-size: 17px;
       letter-spacing: 1.8px; } }
 
 /* A title sits close to its own subtitle. */
