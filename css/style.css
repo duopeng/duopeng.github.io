@@ -460,9 +460,10 @@ body.offcanvas {
 }
 
 #collaborations summary {
-  display: flex;
+  display: grid;
+  grid-template-columns: 0.65em minmax(0, 1fr);
   align-items: center;
-  gap: 0.9em;
+  gap: 3px 0.9em;
   cursor: pointer;
   list-style: none;
 }
@@ -473,7 +474,6 @@ body.offcanvas {
 
 #collaborations summary::before {
   content: "";
-  flex: 0 0 0.65em;
   height: 0.65em;
   border: solid #136ca7;
   border-width: 0 2px 2px 0;
@@ -486,6 +486,18 @@ body.offcanvas {
 
 #collaborations summary .colorlib-heading {
   margin-bottom: 0;
+}
+
+.collaborations-hint {
+  grid-column: 2;
+  color: #136ca7;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+#collaborations details[open] .collaborations-hint {
+  display: none;
 }
 
 #collaborations summary:hover .colorlib-heading,
