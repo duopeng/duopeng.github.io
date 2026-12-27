@@ -749,7 +749,7 @@ body {
   text-wrap: pretty;
   font-size: 1.08em;
   font-weight: 700;
-  color: #202b36;
+  color: #547995;
 }
 
 .publication-title::after {
@@ -772,6 +772,10 @@ body {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.publication-authors strong {
+  color: #202b36;
 }
 
 @media (max-width: 480px) {
