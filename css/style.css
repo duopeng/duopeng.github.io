@@ -539,6 +539,22 @@ body.offcanvas {
   padding-left: 66px;
 }
 
+/* Role markers, beside author names and in the key: larger and heavier than a default superscript.
+   The raise is small enough that the glyphs stay inside the clipped author line. */
+.publication-authors sup,
+.publication-key sup {
+  top: -0.22em;
+  font-size: 13px;
+  font-weight: 700;
+  color: #202b36;
+}
+
+/* In the key the markers are larger still, so each one reads at a glance. */
+.publication-key sup {
+  top: -0.2em;
+  font-size: 16px;
+}
+
 .publication-list {
   padding-left: 1.6em;
   line-height: 1.55;
@@ -665,6 +681,11 @@ body.offcanvas {
 @media (max-width: 480px) {
   .publication-authors {
     font-size: 14px;
+  }
+
+  /* The names are one pixel smaller on phones, and the markers follow. */
+  .publication-authors sup {
+    font-size: 12px;
   }
 }
 
