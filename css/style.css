@@ -533,6 +533,12 @@ body.offcanvas {
   font-size: 0.95em;
 }
 
+/* The key closes the senior-author list and lines up with its text. */
+.featured-publications + .publication-key {
+  margin: 1.9em 0 0;
+  padding-left: 66px;
+}
+
 .publication-list {
   padding-left: 1.6em;
   line-height: 1.55;
@@ -600,6 +606,10 @@ body.offcanvas {
 
   .featured-publications .publication-authors {
     clear: both;
+  }
+
+  .featured-publications + .publication-key {
+    padding-left: 0;
   }
 }
 
