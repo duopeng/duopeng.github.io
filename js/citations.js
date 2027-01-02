@@ -33,7 +33,6 @@
     if (paper.hasAttribute('data-citations')) {
       paper.after(link);
     } else {
-      link.append(' on Google Scholar');
       paper.parentElement.querySelector('.publication-meta').append(link);
     }
   });
